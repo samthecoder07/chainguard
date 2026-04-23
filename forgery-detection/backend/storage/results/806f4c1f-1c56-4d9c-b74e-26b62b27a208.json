@@ -1,0 +1,1851 @@
+{
+  "id": "806f4c1f-1c56-4d9c-b74e-26b62b27a208",
+  "filename": "001007__PMJAY_HR_PP_2025_R3_2026031310058230__3d2859e2-afb1-4cf4-abbe-22e782db6a15.jpg",
+  "timestamp": "2026-04-22T12:11:32",
+  "risk_score": "LOW",
+  "confidence": 0.369,
+  "color": "green",
+  "flagged_stages": [
+    {
+      "key": "stage_3_edge_boundary",
+      "name": "Edge & Boundary Detection",
+      "confidence": 0.35,
+      "weight": 0.1
+    },
+    {
+      "key": "stage_5_layout",
+      "name": "Structural Layout Analysis",
+      "confidence": 0.42000000000000004,
+      "weight": 0.1
+    },
+    {
+      "key": "stage_6_ocr_font",
+      "name": "OCR + Font Analysis",
+      "confidence": 0.42,
+      "weight": 0.1
+    },
+    {
+      "key": "stage_7_noise",
+      "name": "Noise Pattern Analysis",
+      "confidence": 0.9,
+      "weight": 0.1
+    },
+    {
+      "key": "stage_8_ela",
+      "name": "Error Level Analysis",
+      "confidence": 0.95,
+      "weight": 0.1
+    },
+    {
+      "key": "stage_9_color",
+      "name": "Color & Illumination Analysis",
+      "confidence": 0.85,
+      "weight": 0.05
+    },
+    {
+      "key": "stage_10_metadata",
+      "name": "Metadata Forensics",
+      "confidence": 0.44999999999999996,
+      "weight": 0.05
+    }
+  ],
+  "stages": {
+    "stage_1_ai_generated": {
+      "stage": "AI-Generated Document Detection",
+      "flagged": false,
+      "confidence": 0.0,
+      "tamper_type": "No anomaly detected",
+      "regions": [],
+      "details": "Laplacian variance=42.04, edge density=0.0158, texture std=43.21; checks: very low document noise, perfect dpi consistency"
+    },
+    "stage_2_partial_ai": {
+      "stage": "Partial AI Edit Detection",
+      "flagged": false,
+      "confidence": 0.0,
+      "tamper_type": "No anomaly detected",
+      "regions": [],
+      "details": "Median noise baseline=4.46, std=125.09, threshold=-370.80, candidate regions=0"
+    },
+    "stage_3_edge_boundary": {
+      "stage": "Edge & Boundary Detection",
+      "flagged": true,
+      "confidence": 0.35,
+      "tamper_type": "Pasted boundary anomalies",
+      "regions": [
+        {
+          "x": 1373,
+          "y": 892,
+          "w": 225,
+          "h": 1870,
+          "label": "Possible Pasted Region"
+        }
+      ],
+      "details": "Detected 1 suspicious rectangular contours"
+    },
+    "stage_4_image_hashing": {
+      "stage": "Image Hashing",
+      "flagged": false,
+      "confidence": 0.0,
+      "tamper_type": "No anomaly detected",
+      "regions": [],
+      "details": "Computed 40 candidate perceptual hashes; duplicates found=0",
+      "region_hashes": [
+        {
+          "x": 1874,
+          "y": 3455,
+          "w": 28,
+          "h": 53,
+          "hash": "b18e06c3e1d8f4ea"
+        },
+        {
+          "x": 2191,
+          "y": 3326,
+          "w": 289,
+          "h": 170,
+          "hash": "d6cacc19368e5cb1"
+        },
+        {
+          "x": 1624,
+          "y": 3266,
+          "w": 33,
+          "h": 46,
+          "hash": "a0b15fdc5e923662"
+        },
+        {
+          "x": 1547,
+          "y": 3262,
+          "w": 41,
+          "h": 62,
+          "hash": "d49ca3c183ea3bc3"
+        },
+        {
+          "x": 1516,
+          "y": 3243,
+          "w": 37,
+          "h": 68,
+          "hash": "8acd7cb00b322bdd"
+        },
+        {
+          "x": 1446,
+          "y": 3224,
+          "w": 57,
+          "h": 94,
+          "hash": "c16a6ae383dcdd09"
+        },
+        {
+          "x": 1553,
+          "y": 3176,
+          "w": 50,
+          "h": 56,
+          "hash": "b1fb8ef0940e8999"
+        },
+        {
+          "x": 1073,
+          "y": 3137,
+          "w": 26,
+          "h": 37,
+          "hash": "d6f605c0b2317a6e"
+        },
+        {
+          "x": 1380,
+          "y": 3117,
+          "w": 26,
+          "h": 47,
+          "hash": "b752b79cd861d890"
+        },
+        {
+          "x": 225,
+          "y": 2887,
+          "w": 51,
+          "h": 43,
+          "hash": "bf6ad0b1c69dc085"
+        },
+        {
+          "x": 216,
+          "y": 2854,
+          "w": 27,
+          "h": 33,
+          "hash": "bf6081bce48bc599"
+        },
+        {
+          "x": 2405,
+          "y": 2819,
+          "w": 75,
+          "h": 19,
+          "hash": "ff53fefcc0888880"
+        },
+        {
+          "x": 274,
+          "y": 2755,
+          "w": 70,
+          "h": 43,
+          "hash": "ea6285afca36d81c"
+        },
+        {
+          "x": 205,
+          "y": 2700,
+          "w": 72,
+          "h": 142,
+          "hash": "bfcde0e4489be04a"
+        },
+        {
+          "x": 247,
+          "y": 2631,
+          "w": 83,
+          "h": 60,
+          "hash": "ef7880afd415f842"
+        },
+        {
+          "x": 266,
+          "y": 2573,
+          "w": 44,
+          "h": 59,
+          "hash": "dafa9434e2944b87"
+        },
+        {
+          "x": 100,
+          "y": 2505,
+          "w": 66,
+          "h": 54,
+          "hash": "ba50d19785a9aba9"
+        },
+        {
+          "x": 67,
+          "y": 2487,
+          "w": 26,
+          "h": 48,
+          "hash": "f25b39a7c5dcc220"
+        },
+        {
+          "x": 2232,
+          "y": 2384,
+          "w": 209,
+          "h": 211,
+          "hash": "834ec39d2e5a1af2"
+        },
+        {
+          "x": 1027,
+          "y": 2368,
+          "w": 36,
+          "h": 48,
+          "hash": "9428fbf4d407f04b"
+        },
+        {
+          "x": 1187,
+          "y": 2350,
+          "w": 40,
+          "h": 56,
+          "hash": "aed8435b96e4e0b1"
+        },
+        {
+          "x": 2221,
+          "y": 2273,
+          "w": 186,
+          "h": 152,
+          "hash": "8fe5cba04a1bb316"
+        },
+        {
+          "x": 1112,
+          "y": 2243,
+          "w": 45,
+          "h": 49,
+          "hash": "84ffab78b060983d"
+        },
+        {
+          "x": 1057,
+          "y": 2240,
+          "w": 53,
+          "h": 60,
+          "hash": "a9edd336ad4861c2"
+        },
+        {
+          "x": 1890,
+          "y": 2236,
+          "w": 82,
+          "h": 58,
+          "hash": "aadad468ad4b9a15"
+        },
+        {
+          "x": 1998,
+          "y": 2228,
+          "w": 65,
+          "h": 88,
+          "hash": "8f22a4877038decf"
+        },
+        {
+          "x": 2080,
+          "y": 2222,
+          "w": 114,
+          "h": 98,
+          "hash": "ab8cc5730e9d7168"
+        },
+        {
+          "x": 737,
+          "y": 2196,
+          "w": 31,
+          "h": 62,
+          "hash": "a43fd1809ee8d387"
+        },
+        {
+          "x": 805,
+          "y": 2190,
+          "w": 48,
+          "h": 57,
+          "hash": "9cfec151870e6fa0"
+        },
+        {
+          "x": 2143,
+          "y": 2189,
+          "w": 23,
+          "h": 37,
+          "hash": "fbadac36c3d0c8c0"
+        },
+        {
+          "x": 898,
+          "y": 2178,
+          "w": 41,
+          "h": 52,
+          "hash": "acedc13acd198e1a"
+        },
+        {
+          "x": 938,
+          "y": 2173,
+          "w": 52,
+          "h": 94,
+          "hash": "9f7e80fd6103a626"
+        },
+        {
+          "x": 853,
+          "y": 2164,
+          "w": 39,
+          "h": 65,
+          "hash": "ece9d14fb824cb12"
+        },
+        {
+          "x": 2207,
+          "y": 2155,
+          "w": 164,
+          "h": 138,
+          "hash": "9f69d4ea4a98c4b8"
+        },
+        {
+          "x": 1936,
+          "y": 2155,
+          "w": 34,
+          "h": 30,
+          "hash": "ad80c2b7da27965a"
+        },
+        {
+          "x": 1069,
+          "y": 2153,
+          "w": 32,
+          "h": 55,
+          "hash": "ace491f19e137e24"
+        },
+        {
+          "x": 1154,
+          "y": 2145,
+          "w": 28,
+          "h": 51,
+          "hash": "938f5fb0639ce01a"
+        },
+        {
+          "x": 1107,
+          "y": 2142,
+          "w": 45,
+          "h": 59,
+          "hash": "8cede116db069f28"
+        },
+        {
+          "x": 1884,
+          "y": 2132,
+          "w": 49,
+          "h": 66,
+          "hash": "84cef271f0e04b3b"
+        },
+        {
+          "x": 2037,
+          "y": 2131,
+          "w": 150,
+          "h": 52,
+          "hash": "fa92f56a8312945d"
+        }
+      ]
+    },
+    "stage_5_layout": {
+      "stage": "Structural Layout Analysis",
+      "flagged": true,
+      "confidence": 0.42000000000000004,
+      "tamper_type": "Layout inconsistency",
+      "regions": [
+        {
+          "x": 1512,
+          "y": 909,
+          "w": 150,
+          "h": 34,
+          "label": "Layout Inconsistency Detected"
+        },
+        {
+          "x": 1154,
+          "y": 3129,
+          "w": 53,
+          "h": 14,
+          "label": "Layout Inconsistency Detected"
+        },
+        {
+          "x": 1534,
+          "y": 3170,
+          "w": 79,
+          "h": 75,
+          "label": "Layout Inconsistency Detected"
+        },
+        {
+          "x": 1526,
+          "y": 3194,
+          "w": 128,
+          "h": 130,
+          "label": "Layout Inconsistency Detected"
+        },
+        {
+          "x": 1529,
+          "y": 3242,
+          "w": 130,
+          "h": 81,
+          "label": "Layout Inconsistency Detected"
+        },
+        {
+          "x": 1670,
+          "y": 3417,
+          "w": 260,
+          "h": 91,
+          "label": "Layout Inconsistency Detected"
+        },
+        {
+          "x": 2192,
+          "y": 3475,
+          "w": 32,
+          "h": 20,
+          "label": "Layout Inconsistency Detected"
+        }
+      ],
+      "details": "Detected 17 text boxes; baseline left margin=1375.0; flagged=7"
+    },
+    "stage_6_ocr_font": {
+      "stage": "OCR + Font Analysis",
+      "flagged": true,
+      "confidence": 0.42,
+      "tamper_type": "Font mismatch or spacing irregularity",
+      "regions": [
+        {
+          "x": 143,
+          "y": 2359,
+          "w": 111,
+          "h": 61,
+          "label": "Font Inconsistency"
+        },
+        {
+          "x": 2218,
+          "y": 2270,
+          "w": 171,
+          "h": 157,
+          "label": "Font Inconsistency"
+        },
+        {
+          "x": 104,
+          "y": 2420,
+          "w": 100,
+          "h": 47,
+          "label": "Irregular Spacing"
+        },
+        {
+          "x": 2231,
+          "y": 2381,
+          "w": 195,
+          "h": 212,
+          "label": "Font Inconsistency"
+        },
+        {
+          "x": 1529,
+          "y": 2956,
+          "w": 74,
+          "h": 22,
+          "label": "Irregular Spacing"
+        },
+        {
+          "x": 1670,
+          "y": 3459,
+          "w": 97,
+          "h": 49,
+          "label": "Irregular Spacing"
+        }
+      ],
+      "details": "Stroke baseline=3.76, height baseline=25.00, spacing baseline=13.00, flagged=6"
+    },
+    "stage_7_noise": {
+      "stage": "Noise Pattern Analysis",
+      "flagged": true,
+      "confidence": 0.9,
+      "tamper_type": "Noise inconsistency",
+      "regions": [
+        {
+          "x": 1830,
+          "y": 3420,
+          "w": 90,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 990,
+          "y": 3240,
+          "w": 330,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 780,
+          "y": 3240,
+          "w": 150,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1350,
+          "y": 3180,
+          "w": 300,
+          "h": 120,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1350,
+          "y": 3120,
+          "w": 60,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1110,
+          "y": 3120,
+          "w": 90,
+          "h": 30,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1020,
+          "y": 3120,
+          "w": 60,
+          "h": 30,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1350,
+          "y": 2940,
+          "w": 90,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1560,
+          "y": 2610,
+          "w": 60,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1560,
+          "y": 2520,
+          "w": 30,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 2340,
+          "y": 2430,
+          "w": 60,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1020,
+          "y": 2370,
+          "w": 30,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1080,
+          "y": 2340,
+          "w": 150,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 2100,
+          "y": 2250,
+          "w": 60,
+          "h": 30,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1890,
+          "y": 2250,
+          "w": 60,
+          "h": 30,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1050,
+          "y": 2250,
+          "w": 120,
+          "h": 60,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1560,
+          "y": 2220,
+          "w": 30,
+          "h": 90,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 810,
+          "y": 2190,
+          "w": 180,
+          "h": 90,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1890,
+          "y": 2160,
+          "w": 60,
+          "h": 30,
+          "label": "Noise Inconsistency - Possible Splice"
+        },
+        {
+          "x": 1080,
+          "y": 2160,
+          "w": 90,
+          "h": 30,
+          "label": "Noise Inconsistency - Possible Splice"
+        }
+      ],
+      "details": "Computed 9512 noise blocks; anomalous groups=66"
+    },
+    "stage_8_ela": {
+      "stage": "Error Level Analysis",
+      "flagged": true,
+      "confidence": 0.95,
+      "tamper_type": "ELA anomaly",
+      "regions": [
+        {
+          "x": 1024,
+          "y": 2373,
+          "w": 19,
+          "h": 37,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1199,
+          "y": 2358,
+          "w": 26,
+          "h": 48,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1120,
+          "y": 2358,
+          "w": 16,
+          "h": 50,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1144,
+          "y": 2357,
+          "w": 25,
+          "h": 41,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1057,
+          "y": 2265,
+          "w": 27,
+          "h": 33,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1946,
+          "y": 2261,
+          "w": 22,
+          "h": 29,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1924,
+          "y": 2260,
+          "w": 27,
+          "h": 36,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2174,
+          "y": 2243,
+          "w": 18,
+          "h": 47,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2082,
+          "y": 2240,
+          "w": 36,
+          "h": 52,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1088,
+          "y": 2239,
+          "w": 17,
+          "h": 52,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2128,
+          "y": 2236,
+          "w": 49,
+          "h": 56,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2002,
+          "y": 2233,
+          "w": 30,
+          "h": 47,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 934,
+          "y": 2231,
+          "w": 18,
+          "h": 39,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 815,
+          "y": 2213,
+          "w": 32,
+          "h": 24,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 944,
+          "y": 2202,
+          "w": 22,
+          "h": 35,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2138,
+          "y": 2198,
+          "w": 20,
+          "h": 30,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 869,
+          "y": 2191,
+          "w": 21,
+          "h": 29,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2143,
+          "y": 2186,
+          "w": 23,
+          "h": 28,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 969,
+          "y": 2183,
+          "w": 24,
+          "h": 51,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2077,
+          "y": 2143,
+          "w": 43,
+          "h": 38,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2036,
+          "y": 2142,
+          "w": 30,
+          "h": 37,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1944,
+          "y": 2080,
+          "w": 18,
+          "h": 34,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1865,
+          "y": 2064,
+          "w": 19,
+          "h": 35,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1924,
+          "y": 2058,
+          "w": 23,
+          "h": 46,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2050,
+          "y": 2057,
+          "w": 31,
+          "h": 40,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1979,
+          "y": 1988,
+          "w": 24,
+          "h": 26,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1467,
+          "y": 1979,
+          "w": 23,
+          "h": 29,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 1842,
+          "y": 1970,
+          "w": 28,
+          "h": 34,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 2028,
+          "y": 1968,
+          "w": 36,
+          "h": 35,
+          "label": "ELA Anomaly Detected"
+        },
+        {
+          "x": 952,
+          "y": 1917,
+          "w": 28,
+          "h": 37,
+          "label": "ELA Anomaly Detected"
+        }
+      ],
+      "details": "Thresholded ELA heatmap yielded 82 suspicious regions"
+    },
+    "stage_9_color": {
+      "stage": "Color & Illumination Analysis",
+      "flagged": true,
+      "confidence": 0.85,
+      "tamper_type": "Color or illumination anomaly",
+      "regions": [
+        {
+          "x": 1700,
+          "y": 3460,
+          "w": 60,
+          "h": 40,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2320,
+          "y": 3400,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 1400,
+          "y": 3280,
+          "w": 60,
+          "h": 220,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2200,
+          "y": 3220,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2240,
+          "y": 3200,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2280,
+          "y": 3180,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 1460,
+          "y": 3180,
+          "w": 140,
+          "h": 80,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 1380,
+          "y": 3180,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 1380,
+          "y": 3120,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 1340,
+          "y": 3120,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2320,
+          "y": 3060,
+          "w": 160,
+          "h": 120,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 0,
+          "y": 2980,
+          "w": 20,
+          "h": 40,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 1360,
+          "y": 2960,
+          "w": 40,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 1460,
+          "y": 2900,
+          "w": 700,
+          "h": 80,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 0,
+          "y": 2720,
+          "w": 20,
+          "h": 120,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 240,
+          "y": 2500,
+          "w": 80,
+          "h": 180,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 0,
+          "y": 2100,
+          "w": 1200,
+          "h": 1400,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 0,
+          "y": 2040,
+          "w": 20,
+          "h": 40,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2200,
+          "y": 1900,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2180,
+          "y": 1860,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2160,
+          "y": 1660,
+          "w": 60,
+          "h": 120,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 0,
+          "y": 1640,
+          "w": 80,
+          "h": 360,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2160,
+          "y": 1600,
+          "w": 40,
+          "h": 40,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2180,
+          "y": 1480,
+          "w": 20,
+          "h": 20,
+          "label": "Color/Illumination Inconsistency"
+        },
+        {
+          "x": 2140,
+          "y": 1480,
+          "w": 20,
+          "h": 80,
+          "label": "Color/Illumination Inconsistency"
+        }
+      ],
+      "details": "Brightness baseline=191.40, hue baseline=97.03, flagged=26"
+    },
+    "stage_10_metadata": {
+      "stage": "Metadata Forensics",
+      "flagged": true,
+      "confidence": 0.44999999999999996,
+      "tamper_type": "Metadata Anomaly: Author and creator fields are empty",
+      "regions": [],
+      "details": "Author and creator fields are empty",
+      "metadata": {}
+    }
+  },
+  "bounding_boxes": [
+    {
+      "x": 1373,
+      "y": 892,
+      "w": 225,
+      "h": 1870,
+      "label": "Possible Pasted Region",
+      "stage": 3,
+      "stage_key": "stage_3_edge_boundary"
+    },
+    {
+      "x": 1512,
+      "y": 909,
+      "w": 150,
+      "h": 34,
+      "label": "Layout Inconsistency Detected",
+      "stage": 5,
+      "stage_key": "stage_5_layout"
+    },
+    {
+      "x": 1154,
+      "y": 3129,
+      "w": 53,
+      "h": 14,
+      "label": "Layout Inconsistency Detected",
+      "stage": 5,
+      "stage_key": "stage_5_layout"
+    },
+    {
+      "x": 1534,
+      "y": 3170,
+      "w": 79,
+      "h": 75,
+      "label": "Layout Inconsistency Detected",
+      "stage": 5,
+      "stage_key": "stage_5_layout"
+    },
+    {
+      "x": 1526,
+      "y": 3194,
+      "w": 128,
+      "h": 130,
+      "label": "Layout Inconsistency Detected",
+      "stage": 5,
+      "stage_key": "stage_5_layout"
+    },
+    {
+      "x": 1529,
+      "y": 3242,
+      "w": 130,
+      "h": 81,
+      "label": "Layout Inconsistency Detected",
+      "stage": 5,
+      "stage_key": "stage_5_layout"
+    },
+    {
+      "x": 1670,
+      "y": 3417,
+      "w": 260,
+      "h": 91,
+      "label": "Layout Inconsistency Detected",
+      "stage": 5,
+      "stage_key": "stage_5_layout"
+    },
+    {
+      "x": 2192,
+      "y": 3475,
+      "w": 32,
+      "h": 20,
+      "label": "Layout Inconsistency Detected",
+      "stage": 5,
+      "stage_key": "stage_5_layout"
+    },
+    {
+      "x": 143,
+      "y": 2359,
+      "w": 111,
+      "h": 61,
+      "label": "Font Inconsistency",
+      "stage": 6,
+      "stage_key": "stage_6_ocr_font"
+    },
+    {
+      "x": 2218,
+      "y": 2270,
+      "w": 171,
+      "h": 157,
+      "label": "Font Inconsistency",
+      "stage": 6,
+      "stage_key": "stage_6_ocr_font"
+    },
+    {
+      "x": 104,
+      "y": 2420,
+      "w": 100,
+      "h": 47,
+      "label": "Irregular Spacing",
+      "stage": 6,
+      "stage_key": "stage_6_ocr_font"
+    },
+    {
+      "x": 2231,
+      "y": 2381,
+      "w": 195,
+      "h": 212,
+      "label": "Font Inconsistency",
+      "stage": 6,
+      "stage_key": "stage_6_ocr_font"
+    },
+    {
+      "x": 1529,
+      "y": 2956,
+      "w": 74,
+      "h": 22,
+      "label": "Irregular Spacing",
+      "stage": 6,
+      "stage_key": "stage_6_ocr_font"
+    },
+    {
+      "x": 1670,
+      "y": 3459,
+      "w": 97,
+      "h": 49,
+      "label": "Irregular Spacing",
+      "stage": 6,
+      "stage_key": "stage_6_ocr_font"
+    },
+    {
+      "x": 1830,
+      "y": 3420,
+      "w": 90,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 990,
+      "y": 3240,
+      "w": 330,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 780,
+      "y": 3240,
+      "w": 150,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1350,
+      "y": 3180,
+      "w": 300,
+      "h": 120,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1350,
+      "y": 3120,
+      "w": 60,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1110,
+      "y": 3120,
+      "w": 90,
+      "h": 30,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1020,
+      "y": 3120,
+      "w": 60,
+      "h": 30,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1350,
+      "y": 2940,
+      "w": 90,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1560,
+      "y": 2610,
+      "w": 60,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1560,
+      "y": 2520,
+      "w": 30,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 2340,
+      "y": 2430,
+      "w": 60,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1020,
+      "y": 2370,
+      "w": 30,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1080,
+      "y": 2340,
+      "w": 150,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 2100,
+      "y": 2250,
+      "w": 60,
+      "h": 30,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1890,
+      "y": 2250,
+      "w": 60,
+      "h": 30,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1050,
+      "y": 2250,
+      "w": 120,
+      "h": 60,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1560,
+      "y": 2220,
+      "w": 30,
+      "h": 90,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 810,
+      "y": 2190,
+      "w": 180,
+      "h": 90,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1890,
+      "y": 2160,
+      "w": 60,
+      "h": 30,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1080,
+      "y": 2160,
+      "w": 90,
+      "h": 30,
+      "label": "Noise Inconsistency - Possible Splice",
+      "stage": 7,
+      "stage_key": "stage_7_noise"
+    },
+    {
+      "x": 1024,
+      "y": 2373,
+      "w": 19,
+      "h": 37,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1199,
+      "y": 2358,
+      "w": 26,
+      "h": 48,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1120,
+      "y": 2358,
+      "w": 16,
+      "h": 50,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1144,
+      "y": 2357,
+      "w": 25,
+      "h": 41,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1057,
+      "y": 2265,
+      "w": 27,
+      "h": 33,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1946,
+      "y": 2261,
+      "w": 22,
+      "h": 29,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1924,
+      "y": 2260,
+      "w": 27,
+      "h": 36,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2174,
+      "y": 2243,
+      "w": 18,
+      "h": 47,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2082,
+      "y": 2240,
+      "w": 36,
+      "h": 52,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1088,
+      "y": 2239,
+      "w": 17,
+      "h": 52,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2128,
+      "y": 2236,
+      "w": 49,
+      "h": 56,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2002,
+      "y": 2233,
+      "w": 30,
+      "h": 47,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 934,
+      "y": 2231,
+      "w": 18,
+      "h": 39,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 815,
+      "y": 2213,
+      "w": 32,
+      "h": 24,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 944,
+      "y": 2202,
+      "w": 22,
+      "h": 35,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2138,
+      "y": 2198,
+      "w": 20,
+      "h": 30,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 869,
+      "y": 2191,
+      "w": 21,
+      "h": 29,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2143,
+      "y": 2186,
+      "w": 23,
+      "h": 28,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 969,
+      "y": 2183,
+      "w": 24,
+      "h": 51,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2077,
+      "y": 2143,
+      "w": 43,
+      "h": 38,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2036,
+      "y": 2142,
+      "w": 30,
+      "h": 37,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1944,
+      "y": 2080,
+      "w": 18,
+      "h": 34,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1865,
+      "y": 2064,
+      "w": 19,
+      "h": 35,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1924,
+      "y": 2058,
+      "w": 23,
+      "h": 46,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2050,
+      "y": 2057,
+      "w": 31,
+      "h": 40,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1979,
+      "y": 1988,
+      "w": 24,
+      "h": 26,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1467,
+      "y": 1979,
+      "w": 23,
+      "h": 29,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1842,
+      "y": 1970,
+      "w": 28,
+      "h": 34,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 2028,
+      "y": 1968,
+      "w": 36,
+      "h": 35,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 952,
+      "y": 1917,
+      "w": 28,
+      "h": 37,
+      "label": "ELA Anomaly Detected",
+      "stage": 8,
+      "stage_key": "stage_8_ela"
+    },
+    {
+      "x": 1700,
+      "y": 3460,
+      "w": 60,
+      "h": 40,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2320,
+      "y": 3400,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 1400,
+      "y": 3280,
+      "w": 60,
+      "h": 220,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2200,
+      "y": 3220,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2240,
+      "y": 3200,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2280,
+      "y": 3180,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 1460,
+      "y": 3180,
+      "w": 140,
+      "h": 80,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 1380,
+      "y": 3180,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 1380,
+      "y": 3120,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 1340,
+      "y": 3120,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2320,
+      "y": 3060,
+      "w": 160,
+      "h": 120,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 0,
+      "y": 2980,
+      "w": 20,
+      "h": 40,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 1360,
+      "y": 2960,
+      "w": 40,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 1460,
+      "y": 2900,
+      "w": 700,
+      "h": 80,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 0,
+      "y": 2720,
+      "w": 20,
+      "h": 120,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 240,
+      "y": 2500,
+      "w": 80,
+      "h": 180,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 0,
+      "y": 2100,
+      "w": 1200,
+      "h": 1400,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 0,
+      "y": 2040,
+      "w": 20,
+      "h": 40,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2200,
+      "y": 1900,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2180,
+      "y": 1860,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2160,
+      "y": 1660,
+      "w": 60,
+      "h": 120,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 0,
+      "y": 1640,
+      "w": 80,
+      "h": 360,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2160,
+      "y": 1600,
+      "w": 40,
+      "h": 40,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2180,
+      "y": 1480,
+      "w": 20,
+      "h": 20,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    },
+    {
+      "x": 2140,
+      "y": 1480,
+      "w": 20,
+      "h": 80,
+      "label": "Color/Illumination Inconsistency",
+      "stage": 9,
+      "stage_key": "stage_9_color"
+    }
+  ],
+  "annotated_image_path": "/storage/results/806f4c1f-1c56-4d9c-b74e-26b62b27a208_annotated.jpg",
+  "report_path": "C:\\Users\\lakshmanan\\OneDrive\\Desktop\\chainguard\\forgery-detection\\backend\\storage\\results\\806f4c1f-1c56-4d9c-b74e-26b62b27a208_report.pdf"
+}
